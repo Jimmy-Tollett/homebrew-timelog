@@ -1,9 +1,9 @@
 class Timelog < Formula
   desc "Periodic time logger for Hammerspoon with Jira integration"
   homepage "https://github.com/Jimmy-Tollett/homebrew-timelog"
-  url "https://github.com/Jimmy-Tollett/homebrew-timelog/releases/download/v0.0.0/placeholder.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
-  version "0.0.0"
+  url "https://github.com/Jimmy-Tollett/homebrew-timelog/releases/download/v1.0.0/timelog-1.0.0.tar.gz"
+  sha256 "5d4e026ed1dcedbebd92d998f8704a5bd27c8c9f0a274a7d201be4ef3ec68544"
+  version "1.0.0"
   license "MIT"
 
   def install
