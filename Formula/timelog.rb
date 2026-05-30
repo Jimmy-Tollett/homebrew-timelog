@@ -6,8 +6,6 @@ class Timelog < Formula
   version "0.0.0"
   license "MIT"
 
-  depends_on cask: "hammerspoon"
-
   def install
     (share/"timelog").install Dir["core", "sources", "ui", "reporters", "init.lua"]
     bin.install "timelog-setup"
